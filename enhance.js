@@ -1,0 +1,1 @@
+document.querySelector('.carousel')?.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();e.currentTarget.scrollBy({left:e.key==='ArrowRight'?280:-280,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}});
